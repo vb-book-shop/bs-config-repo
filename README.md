@@ -3,8 +3,6 @@
 **Centralized Configuration Repository for BookStore Microservices**  
 *The single source of truth for all shared and service-specific configurations, consumed by Spring Cloud Config Server.*
 
----
-
 ## 🎯 Purpose
 
 In a distributed microservices architecture, managing configuration across multiple environments (dev, staging, prod) and services can quickly become chaotic. 
