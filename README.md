@@ -1,4 +1,4 @@
-# 📦 bs-config-repo
+# bs-config-repo
 
 **Centralized Configuration Repository for BookStore Microservices**  
 *The single source of truth for all shared and service-specific configurations, consumed by Spring Cloud Config Server.*
